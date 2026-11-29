@@ -21,9 +21,8 @@ I build distributed and data-intensive systems, from a database-backed execution
 
 ### <a href="https://github.com/sanadhamadd/orqestra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/orqestra-dark.svg"><img src="assets/titles/orqestra-light.svg" width="203" alt="Orqestra. Python, distributed systems."></picture></a>
 
+<a href="https://github.com/sanadhamadd/orqestra#watch-the-film"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-dark.svg"><img src="assets/titles/watch-film-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
 A workload engine that splits large AI and data jobs into tasks and runs them across independent workers, with PostgreSQL as the queue. Stress-tested with 76,001 live LLM API calls; no work was lost when 5 of 16 workers stopped. About 4,900 automated tests.
-
-[Watch the 1:19 film](https://github.com/sanadhamadd/orqestra#watch-the-film)
 
 ### <a href="https://github.com/sanadhamadd/hr-operations-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hr-operations-platform-dark.svg"><img src="assets/titles/hr-operations-platform-light.svg" width="308" alt="HR Operations Platform. TypeScript, product and web, in progress."></picture></a>
 
