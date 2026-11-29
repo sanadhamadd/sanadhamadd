@@ -23,6 +23,8 @@ I build distributed and data-intensive systems, from a database-backed execution
 
 A workload engine that splits large AI and data jobs into tasks and runs them across independent workers, with PostgreSQL as the queue. Stress-tested with 76,001 live LLM API calls; no work was lost when 5 of 16 workers stopped. About 4,900 automated tests.
 
+[Watch the 1:19 film](https://github.com/sanadhamadd/orqestra#watch-the-film)
+
 ### <a href="https://github.com/sanadhamadd/hr-operations-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hr-operations-platform-dark.svg"><img src="assets/titles/hr-operations-platform-light.svg" width="308" alt="HR Operations Platform. TypeScript, product and web, in progress."></picture></a>
 
 An HR platform for policy answers, digital forms and approvals, built on Next.js with a tested **MongoDB** foundation for its data. Live today: <!-- hr-status:start -->invitation-only sign-in and role-based access, with automated tests in CI<!-- hr-status:end -->.
