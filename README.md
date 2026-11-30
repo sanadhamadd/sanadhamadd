@@ -27,7 +27,7 @@ A workload engine that splits large AI and data jobs into tasks and runs them ac
 
 ### <a href="https://github.com/sanadhamadd/hr-operations-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hr-operations-platform-dark.svg"><img src="assets/titles/hr-operations-platform-light.svg" width="308" alt="HR Operations Platform. TypeScript, product and web, in progress."></picture></a>
 
-An HR platform for policy answers, digital forms and approvals, built on Next.js with a tested **MongoDB** foundation for its data. Live today: <!-- hr-status:start -->invitation-only sign-in and role-based access, with automated tests in CI<!-- hr-status:end -->.
+An HR platform for policy answers, digital forms and approvals, built on Next.js with a tested **MongoDB** foundation for its data. Live today: <!-- hr-status:start -->invitation-only sign-in with role-based access, database migrations, an audited people service, and per-viewer access rules checked by a permission test suite<!-- hr-status:end -->.
 
 ### <a href="https://github.com/sanadhamadd/firefront-hpc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/firefront-hpc-dark.svg"><img src="assets/titles/firefront-hpc-light.svg" width="232" alt="FireFront-HPC. C, high-performance computing."></picture></a>
 
