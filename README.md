@@ -5,6 +5,8 @@
   See AI_POLICY.md.
 -->
 
+https://github.com/user-attachments/assets/4366b4ba-3b41-4ed9-b4fd-8593e4d0230f
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-light.svg" width="100%" alt="Sanad Hamad. AI, distributed and data-intensive systems. Computer Science and AI, IE University, Madrid.">
