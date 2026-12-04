@@ -31,6 +31,7 @@ An HR platform for policy answers, digital forms and approvals, built on Next.js
 
 ### <a href="https://github.com/sanadhamadd/firefront-hpc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/firefront-hpc-dark.svg"><img src="assets/titles/firefront-hpc-light.svg" width="232" alt="FireFront-HPC. C, high-performance computing."></picture></a>
 
+<a href="https://github.com/sanadhamadd/sanadhamadd/blob/firefront-video/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-dark.svg"><img src="assets/titles/watch-film-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
 A parallel wildfire spread simulator, built as a five-person group project. I wrote the serial baseline, the test suite and the MPI version, which runs 31× faster than serial at 32 ranks.
 
 ### <a href="https://github.com/sanadhamadd/ai-agent-tournament"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/ai-agent-tournament-dark.svg"><img src="assets/titles/ai-agent-tournament-light.svg" width="321" alt="AI Agent Tournament. Python, search and game AI, group project."></picture></a>
