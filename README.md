@@ -10,13 +10,17 @@
   <img src="assets/header-light.svg" width="100%" alt="Sanad Hamad. AI, distributed and data-intensive systems. Computer Science and AI, IE University, Madrid.">
 </picture>
 
-I build distributed and data-intensive systems, from a database-backed execution engine with atomic task claiming and crash recovery to a parallel simulator in C with MPI, and I care about tests, measurements and finishing what I start. Feel free to open an issue, share an idea, or ask me to review your code.
+I build distributed and data-intensive systems, from a database-backed execution engine with atomic task claiming and crash recovery to a parallel simulator in C with MPI, and I care about tests, measurements and finishing what I start.
+
+I'm also a researcher at the IE School of Science & Technology, working on how large scientific workflows are planned and run across heterogeneous computing resources on HPC infrastructure. To see my HPC work so far, watch the short film of [FireFront-HPC](https://github.com/sanadhamadd/sanadhamadd/blob/firefront-video/README.md), our parallel wildfire simulator.
+
+Feel free to open an issue, share an idea, or ask me to review your code.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/selected-work-dark.svg"><img src="assets/titles/selected-work-light.svg" width="316" alt="Selected work"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/helix-dark.svg">
-  <img src="assets/helix-light.svg" align="right" width="400" alt="My activity: a 3D coil running down from September 2026 to now, with one green square per GitHub contribution across all repositories. Orqestra and FireFront-HPC since September 2026, HR Operations Platform since October 28, and API Uptime Monitor at the arrow.">
+  <img src="assets/helix-light.svg" align="right" width="400" alt="My activity: a 3D coil running down from September 2026 to now, with one green square per GitHub contribution across all repositories. Markers show where Orqestra and FireFront-HPC, HR Operations Platform and API Uptime Monitor began, with today at the arrow.">
 </picture>
 
 ### <a href="https://github.com/sanadhamadd/orqestra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/orqestra-dark.svg"><img src="assets/titles/orqestra-light.svg" width="203" alt="Orqestra. Python, distributed systems."></picture></a>
@@ -27,12 +31,23 @@ A workload engine that splits large AI and data jobs into tasks and runs them ac
 
 ### <a href="https://github.com/sanadhamadd/hr-operations-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hr-operations-platform-dark.svg"><img src="assets/titles/hr-operations-platform-light.svg" width="308" alt="HR Operations Platform. TypeScript, product and web, in progress."></picture></a>
 
+<a href="https://github.com/sanadhamadd/hr-operations-platform#watch-the-film"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-dark.svg"><img src="assets/titles/watch-film-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
 An HR platform for policy answers, digital forms and approvals, built on Next.js with a tested **MongoDB** foundation for its data. Live today: <!-- hr-status:start -->invitation-only sign-in with role-based access, database migrations, an audited people service, and per-viewer access rules checked by a permission test suite<!-- hr-status:end -->.
 
-### <a href="https://github.com/sanadhamadd/firefront-hpc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/firefront-hpc-dark.svg"><img src="assets/titles/firefront-hpc-light.svg" width="232" alt="FireFront-HPC. C, high-performance computing."></picture></a>
+### <a href="https://github.com/sanadhamadd/firefront-hpc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/firefront-hpc-dark.svg"><img src="assets/titles/firefront-hpc-light.svg" width="351" alt="FireFront-HPC. C, high-performance computing, group project."></picture></a>
 
 <a href="https://github.com/sanadhamadd/sanadhamadd/blob/firefront-video/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-dark.svg"><img src="assets/titles/watch-film-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
 A parallel wildfire spread simulator, built as a five-person group project. I wrote the serial baseline, the test suite and the MPI version, which runs 31× faster than serial at 32 ranks.
+
+### <a href="https://github.com/sanadhamadd/api-uptime-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/api-uptime-monitor-dark.svg"><img src="assets/titles/api-uptime-monitor-light.svg" width="262" alt="API Uptime Monitor. Java, backend services."></picture></a>
+
+<a href="https://github.com/sanadhamadd/api-uptime-monitor#watch-the-film"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-dark.svg"><img src="assets/titles/watch-film-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
+A Spring Boot service that watches websites and APIs: it checks each one over HTTP at its own interval, keeps every result, works out its uptime and shows when one goes down or comes back up. It runs from a REST API or in the browser, where each service appears as a planet in a 3D view. Checks to private addresses are refused, and CI runs on Java 17 and 21.
+
+### <a href="https://github.com/sanadhamadd/trayce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/trayce-dark.svg"><img src="assets/titles/trayce-light.svg" width="342" alt="trayce. TypeScript, product prototype, group project."></picture></a>
+
+<a href="https://github.com/sanadhamadd/trayce#watch-the-film"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-dark.svg"><img src="assets/titles/watch-film-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
+An AI tray-return system that shows school kitchens what children actually eat, why they leave the rest, and how to fix the dish. A camera scans each tray as it comes back, children say why they left food in three taps, and the kitchen sees the nutrition lost and gets an AI-suggested better recipe. It won the IE University Challenge 2026, out of 70+ teams. I built the MVP, a mobile-first web app in React and TypeScript.
 
 ### <a href="https://github.com/sanadhamadd/ai-agent-tournament"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/ai-agent-tournament-dark.svg"><img src="assets/titles/ai-agent-tournament-light.svg" width="321" alt="AI Agent Tournament. Python, search and game AI, group project."></picture></a>
 
@@ -41,10 +56,6 @@ Four game-playing agents (route planning, chess, Battleship and Catan) built by 
 ### <a href="https://github.com/TatianaQuinnIE/sdd-groupassignment-callhome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/calling-home-planner-dark.svg"><img src="assets/titles/calling-home-planner-light.svg" width="324" alt="Calling-Home Planner. Bicep, cloud infrastructure, group project."></picture></a>
 
 A group project that runs two containerized FastAPI services with SQL databases on Azure. My part was the infrastructure as code in Bicep, keyless GitHub Actions deploys, and monitoring with Log Analytics queries, a dashboard and an SLO.
-
-### <a href="https://github.com/sanadhamadd/api-uptime-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/api-uptime-monitor-dark.svg"><img src="assets/titles/api-uptime-monitor-light.svg" width="266" alt="API Uptime Monitor. Java, backend services, in progress."></picture></a>
-
-A Spring Boot service that checks whether APIs are up and how fast they respond. Live today: a REST API to create, list, update and delete monitors, on-demand HTTP checks by status code or keyword with response times, and CI on Java 17 and 21. Next: scheduled checks, result history and alerts.
 
 <br clear="right">
 
