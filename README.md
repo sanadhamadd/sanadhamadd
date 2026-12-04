@@ -44,6 +44,11 @@ A parallel wildfire spread simulator, built as a five-person group project. I wr
 <a href="https://github.com/sanadhamadd/api-uptime-monitor#watch-the-film"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-solo-dark.svg"><img src="assets/titles/watch-film-solo-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
 A Spring Boot service that watches websites and APIs: it checks each one over HTTP at its own interval, keeps every result, works out its uptime and shows when one goes down or comes back up. It runs from a REST API or in the browser, where each service appears as a planet in a 3D view. Checks to private addresses are refused, and CI runs on Java 17 and 21.
 
+### <a href="https://github.com/TatianaQuinnIE/sdd-groupassignment-callhome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/calling-home-planner-dark.svg"><img src="assets/titles/calling-home-planner-light.svg" width="321" alt="Calling-Home Planner. Bicep, Azure infrastructure, group project."></picture></a>
+
+<a href="https://github.com/sanadhamadd/sanadhamadd/blob/calling-home-video/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-solo-dark.svg"><img src="assets/titles/watch-film-solo-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
+A web app that helps people living abroad find good times to call family and friends back home, planning call windows around their own busy week and each contact's time zone and sleep hours. It was built by a team of five as two containerized FastAPI services with SQL databases on Azure. My part was the infrastructure as code in Bicep, the identity GitHub Actions uses to deploy without stored passwords, and monitoring with Log Analytics queries, a dashboard and an SLO, which all 303 test requests met.
+
 ### <a href="https://github.com/sanadhamadd/trayce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/trayce-dark.svg"><img src="assets/titles/trayce-light.svg" width="342" alt="trayce. TypeScript, product prototype, group project."></picture></a>
 
 <a href="https://github.com/sanadhamadd/trayce#watch-the-film"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/watch-film-solo-dark.svg"><img src="assets/titles/watch-film-solo-light.svg" width="224" alt="Watch the short demo film"></picture></a><br>
@@ -52,10 +57,6 @@ An AI tray-return system that shows school kitchens what children actually eat, 
 ### <a href="https://github.com/sanadhamadd/ai-agent-tournament"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/ai-agent-tournament-dark.svg"><img src="assets/titles/ai-agent-tournament-light.svg" width="321" alt="AI Agent Tournament. Python, search and game AI, group project."></picture></a>
 
 Four game-playing agents (route planning, chess, Battleship and Catan) built by a team of four for a university tournament. My part is the Road Trip agent, which uses A* search and simulated annealing and beat the course's reference agent in 50 of 50 games, with routes 19% shorter on average.
-
-### <a href="https://github.com/TatianaQuinnIE/sdd-groupassignment-callhome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/calling-home-planner-dark.svg"><img src="assets/titles/calling-home-planner-light.svg" width="324" alt="Calling-Home Planner. Bicep, cloud infrastructure, group project."></picture></a>
-
-A group project that runs two containerized FastAPI services with SQL databases on Azure. My part was the infrastructure as code in Bicep, keyless GitHub Actions deploys, and monitoring with Log Analytics queries, a dashboard and an SLO.
 
 <br clear="right">
 
